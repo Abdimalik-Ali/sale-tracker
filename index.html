@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - Sales Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.webp">
+</head>
+<body>
+  <header class="site-header">
+    <span class="brand">Molitech Accessories</span>
+    <nav>
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="sales.html" >Record Sales</a>
+      <a href="history.html" >Sales History</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Dashboard</h1>
+    <section class="cards">
+      <div class="card"><p class="card-label">Total revenue</p><p class="card-value" id="total-revenue">KSh 0</p></div>
+      <div class="card"><p class="card-label">Number of sales</p><p class="card-value" id="sales-count">0</p></div>
+      <div class="card"><p class="card-label">Items sold</p><p class="card-value" id="items-sold">0</p></div>
+    </section>
+    <h2>Recent sales</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Product</th><th>Qty</th><th>Date</th><th class="num">Total</th></tr></thead>
+        <tbody id="recent-body"></tbody>
+      </table>
+    </div>
+    <p class="empty" id="recent-empty" hidden>No sales yet. Go to Record Sales to add your first one.</p>
+  </main>
+  <script src="js/storage.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
